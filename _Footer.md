@@ -1,4 +1,4 @@
-Linux 명령어 모음
+# Linux 명령어 모음
 
 0. --help
 
@@ -32,7 +32,7 @@ Linux 명령어 모음
 
 15. sed
 
-16.more
+16. more
 
 17. find
 
@@ -42,9 +42,9 @@ Linux 명령어 모음
 
 20. diff
 
-21.grep
+21. grep
 
-22.sort
+22. sort
 
 23. cut
 
